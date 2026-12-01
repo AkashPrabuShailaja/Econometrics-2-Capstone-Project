@@ -1,5 +1,5 @@
 # Econometrics-2-Capstone-Project
-Gender Returns to Education in Burkina Faso
+Gender Returns to Education in Burkina Faso.
 
 This report examines how gender causally affects marginal returns to education in the context
 of economic welfare, using household consumption as a proxy. Our analysis finds that
